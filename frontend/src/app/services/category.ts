@@ -15,7 +15,7 @@ export interface Category {
 })
 export class CategoryService {
 
-  private apiUrl = 'http://localhost:8080/api/categories';
+  private apiUrl = 'https://ecommerce-backend-5zjs.onrender.com/api/categories';
 
   constructor(private http: HttpClient) {}
 

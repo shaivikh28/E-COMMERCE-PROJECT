@@ -14,7 +14,7 @@ export interface Customer {
 
 @Injectable({ providedIn: 'root' })
 export class CustomerService {
-  private apiUrl = 'http://localhost:8080/api/customers';
+  private apiUrl = 'https://ecommerce-backend-5zjs.onrender.com/api/customers';
 
   constructor(private http: HttpClient) {}
 

@@ -32,7 +32,7 @@ export interface ProductPayload {
 })
 export class ProductService {
 
-  private apiUrl = 'http://localhost:8080/api/products';
+  private apiUrl = 'https://ecommerce-backend-5zjs.onrender.com/api/products';
 
   constructor(private http: HttpClient) {}
 

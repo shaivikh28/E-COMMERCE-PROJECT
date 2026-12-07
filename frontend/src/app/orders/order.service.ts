@@ -11,7 +11,7 @@ export interface Payment { paymentId: number; orderId: number; method: string; a
 export interface CreateOrder { customerId: number; items: { productId: number; quantity: number }[]; }
 @Injectable({ providedIn: 'root' })
 export class OrderService {
- private http = inject(HttpClient); private base = 'http://localhost:8080/api';
+ private http = inject(HttpClient); private base = 'https://ecommerce-backend-5zjs.onrender.com/api';
  customers(): Observable<Customer[]> { return this.http.get<Customer[]>(`${this.base}/customers`); }
  products(): Observable<Product[]> { return this.http.get<Product[]>(`${this.base}/products`); }
  orders(): Observable<SalesOrder[]> { return this.http.get<SalesOrder[]>(`${this.base}/orders`); }

@@ -20,6 +20,6 @@ export class DashboardService {
   constructor(private http: HttpClient) {}
 
   getSummary(): Observable<DashboardSummary> {
-    return this.http.get<DashboardSummary>('http://localhost:8080/api/dashboard');
+    return this.http.get<DashboardSummary>('https://ecommerce-backend-5zjs.onrender.com/api/dashboard');
   }
 }
