@@ -1,0 +1,11 @@
+# Executed with Node v22.23.5 native TS stripping + minimal describe/it/expect SHIM, NOT Vitest/Angular
+(node:464) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///home/claude/work/E-Commerce-Project/frontend/src/app/orders/order-calc.spec.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /home/claude/work/E-Commerce-Project/frontend/package.json.
+PASS  order-calc > computes line totals in whole paise
+PASS  order-calc > computes subtotal, 18% tax and grand total identically to the backend (HALF_UP)
+PASS  order-calc > rounds exact half-paise tax upwards
+PASS  order-calc > uses the supplied tax rate and treats a not-yet-loaded rate as zero tax
+PASS  order-calc > returns zeros for an empty order
+PASS  order-calc > validates quantity
+Tests run: 6, Failures: 0

@@ -1,0 +1,34 @@
+PASS  payment validation > luhn accepts real test cards and rejects other numbers
+PASS  payment validation > digitsOnly removes spaces and dashes
+PASS  payment validation > a valid card passes, spaces in the number are fine
+PASS  payment validation > every invalid card field gets its own message
+PASS  payment validation > expiry: the current month is valid, a past month is expired
+PASS  payment validation > UPI id format
+PASS  payment validation > cash on delivery needs no extra fields; an unknown method is rejected
+PASS  payment validation > canPay: only unpaid or failed orders that are not cancelled
+Tests run: 8, Failures: 0
+PASS  orders CSV export > writes a header and one row per order with 2-decimal amounts
+PASS  orders CSV export > quotes values that contain commas or quotes
+PASS  orders CSV export > header only for no orders
+PASS  Google Maps link > encodes the address
+PASS  Google Maps link > returns null for a blank address
+PASS  Google Maps embed > uses the key-less embed when no API key is set
+PASS  Google Maps embed > uses the official Maps Embed API when a key is set
+PASS  Google Maps embed > returns null for a blank address
+PASS  CSV payment column > shows the payment status of each order
+Tests run: 9, Failures: 0
+PASS  validators > category: accepts a good name and rejects blank / short / long values
+PASS  validators > customer: code, name, email and phone rules
+PASS  validators > customer: email, phone and addresses are optional when blank
+PASS  validators > product: valid product passes
+PASS  validators > product: every field is validated
+PASS  validators > product: price decimals, non-integer stock and null numbers
+PASS  validators > emptyToNull converts blanks to null and trims text
+Tests run: 7, Failures: 0
+PASS  order-calc > computes line totals in whole paise
+PASS  order-calc > computes subtotal, 18% tax and grand total identically to the backend (HALF_UP)
+PASS  order-calc > rounds exact half-paise tax upwards
+PASS  order-calc > uses the supplied tax rate and treats a not-yet-loaded rate as zero tax
+PASS  order-calc > returns zeros for an empty order
+PASS  order-calc > validates quantity
+Tests run: 6, Failures: 0

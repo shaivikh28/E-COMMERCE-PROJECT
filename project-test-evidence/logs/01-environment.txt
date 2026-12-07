@@ -1,0 +1,20 @@
+== java -version
+Picked up JAVA_TOOL_OPTIONS: -XX:+IgnoreUnrecognizedVMOptions -XX:-UseBASE64Intrinsics
+openjdk version "21.0.13.0.3" 2026-10-24
+OpenJDK Runtime Environment (build 21.0.13.0.3+1-1-24.04.1-Ubuntu)
+OpenJDK 64-Bit Server VM (build 21.0.13.0.3+1-1-24.04.1-Ubuntu, mixed mode, sharing)
+== node -v / npm -v
+v22.23.5
+10.9.9
+== mvn
+mvn: NOT INSTALLED
+== javac
+javac: NOT INSTALLED (jdk.compiler module present, used via java -m)
+== mysql
+mysql client: NOT INSTALLED
+mysqld: NOT INSTALLED
+== browser
+no browser installed
+== network
+repo.maven.apache.org http=000
+registry.npmjs.org http=000

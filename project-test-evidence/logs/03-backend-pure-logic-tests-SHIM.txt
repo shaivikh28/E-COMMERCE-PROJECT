@@ -1,0 +1,19 @@
+# Executed with a minimal local JUnit SHIM (java -m jdk.compiler), NOT real JUnit/Maven
+compile exit code: 0
+PASS  OrderCalculatorTest.grandTotalIsSubtotalPlusTax
+PASS  OrderCalculatorTest.lineTotalMultipliesAndRoundsToTwoDecimals
+PASS  OrderCalculatorTest.taxIsRoundedHalfUp
+PASS  OrderCalculatorTest.duplicateProductIdsAreMergedAndSortedByProductId
+PASS  OrderCalculatorTest.zeroNegativeNullAndMissingEntriesAreRejected
+PASS  OrderCalculatorTest.quantityOverflowIsRejectedInsteadOfWrappingNegative
+PASS  OrderStatusRulesTest.deliveredAndCancelledAreTerminal
+PASS  OrderStatusRulesTest.noteLongerThanColumnIsRejected
+PASS  OrderStatusRulesTest.settableStatusesAreAllowedFromNonTerminalOrders
+PASS  OrderStatusRulesTest.unknownNullAndLowercaseStatusesAreRejected
+PASS  PaymentValidatorTest.methodIsNormalisedAndRestricted
+PASS  PaymentValidatorTest.luhnAcceptsRealTestCardsAndRejectsOthers
+PASS  PaymentValidatorTest.upiIdFormat
+PASS  PaymentValidatorTest.validCardPasses_andSpacesAndDashesAreIgnored
+PASS  PaymentValidatorTest.invalidCardFieldsAreRejectedWithClearMessages
+PASS  PaymentValidatorTest.currentMonthIsNotExpired
+Tests run: 16, Failures: 0

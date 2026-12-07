@@ -1,0 +1,148 @@
+npm notice run frontend@0.0.0 npx
+npm notice run 'ng' test --watch=false
+❯ Building...
+✔ Building...
+Application bundle generation complete. [1.627 seconds] - 2026-12-06T12:48:39.851Z
+
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.1.2 [39m[90m/Users/shaivikh/Downloads/E-Commerce-Project/frontend[39m
+
+ [32m✓[39m [30m[43m frontend [49m[39m src/app/orders/order-list.component.spec.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 209[2mms[22m[39m
+ [32m✓[39m [30m[43m frontend [49m[39m src/app/dashboard/dashboard.component.spec.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 230[2mms[22m[39m
+ [32m✓[39m [30m[43m frontend [49m[39m src/app/customers/customer-detail.component.spec.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 205[2mms[22m[39m
+ [32m✓[39m [30m[43m frontend [49m[39m src/app/orders/order.service.spec.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 20[2mms[22m[39m
+ [32m✓[39m [30m[43m frontend [49m[39m src/app/app.spec.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 76[2mms[22m[39m
+ [31m❯[39m [30m[43m frontend [49m[39m src/app/customers/customer-form.component.spec.ts [2m([22m[2m4 tests[22m[2m | [22m[31m1 failed[39m[2m)[22m[32m 289[2mms[22m[39m
+   [31m❯[39m CustomerFormComponent [2m(4)[22m
+[31m     [31m×[31m validates required fields, email and phone before calling the API[39m[32m 157[2mms[22m[39m
+     [32m✓[39m sends blank optional fields as null and navigates to the directory[32m 26[2mms[22m[39m
+     [32m✓[39m edit mode loads the customer and updates it[32m 51[2mms[22m[39m
+     [32m✓[39m shows a duplicate-code error from the server[32m 53[2mms[22m[39m
+ [32m✓[39m [30m[43m frontend [49m[39m src/app/services/crud-services.spec.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 17[2mms[22m[39m
+ [32m✓[39m [30m[43m frontend [49m[39m src/app/orders/order-history.component.spec.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 40[2mms[22m[39m
+ [32m✓[39m [30m[43m frontend [49m[39m src/app/orders/payment-validators.spec.ts [2m([22m[2m8 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m frontend [49m[39m src/app/http-refresh.interceptor.spec.ts [2m([22m[2m3 tests[22m[2m)[22m[32m 23[2mms[22m[39m
+ [32m✓[39m [30m[43m frontend [49m[39m src/app/services/category.spec.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 11[2mms[22m[39m
+ [32m✓[39m [30m[43m frontend [49m[39m src/app/validators.spec.ts [2m([22m[2m7 tests[22m[2m)[22m[32m 4[2mms[22m[39m
+ [32m✓[39m [30m[43m frontend [49m[39m src/app/services/product.spec.ts [2m([22m[2m2 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m [30m[43m frontend [49m[39m src/app/orders/order-calc.spec.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 3[2mms[22m[39m
+ [32m✓[39m [30m[43m frontend [49m[39m src/app/orders/csv.spec.ts [2m([22m[2m9 tests[22m[2m)[22m[32m 12[2mms[22m[39m
+ [31m❯[39m [30m[43m frontend [49m[39m src/app/categories/category-list.component.spec.ts [2m([22m[2m5 tests[22m[2m | [22m[31m1 failed[39m[2m)[22m[32m 298[2mms[22m[39m
+   [31m❯[39m CategoryListComponent [2m(5)[22m
+     [32m✓[39m lists categories from the API with View / Edit links[32m 165[2mms[22m[39m
+[31m     [31m×[31m filters by the search box[39m[32m 27[2mms[22m[39m
+     [32m✓[39m shows an empty state and an error state[32m 46[2mms[22m[39m
+     [32m✓[39m deletes after confirmation and reloads; shows the server error otherwise[32m 24[2mms[22m[39m
+     [32m✓[39m does nothing when the confirmation is cancelled[32m 34[2mms[22m[39m
+ [31m❯[39m [30m[43m frontend [49m[39m src/app/products/product-list.component.spec.ts [2m([22m[2m5 tests[22m[2m | [22m[31m1 failed[39m[2m)[22m[33m 371[2mms[22m[39m
+   [31m❯[39m ProductListComponent [2m(5)[22m
+     [32m✓[39m lists products with price, stock and actions[32m 212[2mms[22m[39m
+[31m     [31m×[31m category filter narrows the list[39m[32m 48[2mms[22m[39m
+     [32m✓[39m search calls the backend search endpoint after the typing delay[32m 17[2mms[22m[39m
+     [32m✓[39m shows empty and error states[32m 43[2mms[22m[39m
+     [32m✓[39m delete asks for confirmation, calls the API, and surfaces a conflict error[32m 49[2mms[22m[39m
+ [32m✓[39m [30m[43m frontend [49m[39m src/app/orders/create-order.component.spec.ts [2m([22m[2m11 tests[22m[2m)[22m[33m 396[2mms[22m[39m
+ [31m❯[39m [30m[43m frontend [49m[39m src/app/products/product-form.component.spec.ts [2m([22m[2m4 tests[22m[2m | [22m[31m1 failed[39m[2m)[22m[33m 313[2mms[22m[39m
+   [31m❯[39m ProductFormComponent [2m(4)[22m
+[31m     [31m×[31m blocks submit and shows messages for an empty form (no API call)[39m[32m 225[2mms[22m[39m
+     [32m✓[39m creates a product with the expected payload and returns to the list[32m 50[2mms[22m[39m
+     [32m✓[39m edit mode loads the product and saves with PUT[32m 22[2mms[22m[39m
+     [32m✓[39m shows the server error (e.g. duplicate SKU) and stays on the page[32m 13[2mms[22m[39m
+ [32m✓[39m [30m[43m frontend [49m[39m src/app/orders/order-detail.component.spec.ts [2m([22m[2m18 tests[22m[2m)[22m[33m 474[2mms[22m[39m
+
+[31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 4 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m [30m[43m frontend [49m[39m src/app/categories/category-list.component.spec.ts[2m > [22mCategoryListComponent[2m > [22mfilters by the search box
+[31m[1mAssertionError[22m: expected 2 to be 1 // Object.is equality[39m
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[32m- 1[39m
+[31m+ 2[39m
+
+[36m [2m❯[22m src/app/categories/category-list.component.spec.ts:[2m31:52[22m[39m
+    [90m 29|[39m     const { fixture, cmp, el } = await render({ getCategories: () => o…
+    [90m 30|[39m     cmp[33m.[39msearch [33m=[39m [32m'book'[39m[33m;[39m fixture[33m.[39m[34mdetectChanges[39m()[33m;[39m
+    [90m 31|[39m     [34mexpect[39m(el[33m.[39m[34mquerySelectorAll[39m([32m'tbody tr'[39m)[33m.[39mlength)[33m.[39m[34mtoBe[39m([34m1[39m)[33m;[39m
+    [90m   |[39m                                                    [31m^[39m
+    [90m 32|[39m     [34mexpect[39m(el[33m.[39mtextContent)[33m.[39m[34mtoContain[39m([32m'Books'[39m)[33m;[39m
+    [90m 33|[39m   })[33m;[39m
+[90m [2m❯[22m fulfilled chunk-M65JKFVJ.js:[2m93:24[22m[39m
+[90m [2m❯[22m _ZoneDelegate.invoke node_modules/zone.js/fesm2015/zone.js:[2m356:158[22m[39m
+[90m [2m❯[22m _ZoneImpl.run node_modules/zone.js/fesm2015/zone.js:[2m125:35[22m[39m
+[90m [2m❯[22m node_modules/zone.js/fesm2015/zone.js:[2m2083:30[22m[39m
+[90m [2m❯[22m _ZoneDelegate.invokeTask node_modules/zone.js/fesm2015/zone.js:[2m382:171[22m[39m
+[90m [2m❯[22m _ZoneImpl.runTask node_modules/zone.js/fesm2015/zone.js:[2m163:37[22m[39m
+[90m [2m❯[22m drainMicroTaskQueueSynchronously node_modules/zone.js/fesm2015/zone.js:[2m549:23[22m[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/4]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m [30m[43m frontend [49m[39m src/app/customers/customer-form.component.spec.ts[2m > [22mCustomerFormComponent[2m > [22mvalidates required fields, email and phone before calling the API
+[31m[1mAssertionError[22m: expected '← All customersCUSTOMERSAdd customerC…' to contain 'Customer code is required'[39m
+
+Expected: [32m"Customer code is required"[39m
+Received: [31m"← All customersCUSTOMERSAdd customerCustomer code Full name Email (optional) Phone (optional) Billing address (optional) Shipping address (optional) Create customer"[39m
+
+[36m [2m❯[22m src/app/customers/customer-form.component.spec.ts:[2m25:28[22m[39m
+    [90m 23|[39m     cmp[33m.[39m[34msubmit[39m()[33m;[39m fixture[33m.[39m[34mdetectChanges[39m()[33m;[39m
+    [90m 24|[39m     [34mexpect[39m(createCustomer)[33m.[39mnot[33m.[39m[34mtoHaveBeenCalled[39m()[33m;[39m
+    [90m 25|[39m     [34mexpect[39m(el[33m.[39mtextContent)[33m.[39m[34mtoContain[39m([32m'Customer code is required'[39m)[33m;[39m
+    [90m   |[39m                            [31m^[39m
+    [90m 26|[39m     cmp.values = { customerCode: 'C1', fullName: 'Asha Rao', email: 'b…
+    [90m 27|[39m     cmp[33m.[39m[34msubmit[39m()[33m;[39m
+[90m [2m❯[22m new ZoneAwarePromise node_modules/zone.js/fesm2015/zone.js:[2m2238:23[22m[39m
+[90m [2m❯[22m new ZoneAwarePromise node_modules/zone.js/fesm2015/zone.js:[2m2238:23[22m[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/4]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m [30m[43m frontend [49m[39m src/app/products/product-form.component.spec.ts[2m > [22mProductFormComponent[2m > [22mblocks submit and shows messages for an empty form (no API call)
+[31m[1mAssertionError[22m: expected '← All productsCATALOGUEAdd productSKU…' to contain 'SKU is required'[39m
+
+Expected: [32m"SKU is required"[39m
+Received: [31m"← All productsCATALOGUEAdd productSKU Product name Category Select categoryElectronicsUnit price (₹) Stock quantity Description (optional)  Active (available for orders)Create product"[39m
+
+[36m [2m❯[22m src/app/products/product-form.component.spec.ts:[2m28:28[22m[39m
+    [90m 26|[39m     [34mexpect[39m(createProduct)[33m.[39mnot[33m.[39m[34mtoHaveBeenCalled[39m()[33m;[39m
+    [90m 27|[39m     [34mexpect[39m([33mObject[39m[33m.[39m[34mkeys[39m(cmp[33m.[39merrors)[33m.[39mlength)[33m.[39m[34mtoBeGreaterThan[39m([34m3[39m)[33m;[39m
+    [90m 28|[39m     [34mexpect[39m(el[33m.[39mtextContent)[33m.[39m[34mtoContain[39m([32m'SKU is required'[39m)[33m;[39m
+    [90m   |[39m                            [31m^[39m
+    [90m 29|[39m     [34mexpect[39m(el[33m.[39mtextContent)[33m.[39m[34mtoContain[39m([32m'Please choose a category'[39m)[33m;[39m
+    [90m 30|[39m   })[33m;[39m
+[90m [2m❯[22m new ZoneAwarePromise node_modules/zone.js/fesm2015/zone.js:[2m2238:23[22m[39m
+[90m [2m❯[22m new ZoneAwarePromise node_modules/zone.js/fesm2015/zone.js:[2m2238:23[22m[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/4]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m [30m[43m frontend [49m[39m src/app/products/product-list.component.spec.ts[2m > [22mProductListComponent[2m > [22mcategory filter narrows the list
+[31m[1mAssertionError[22m: expected 2 to be 1 // Object.is equality[39m
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[32m- 1[39m
+[31m+ 2[39m
+
+[36m [2m❯[22m src/app/products/product-list.component.spec.ts:[2m36:52[22m[39m
+    [90m 34|[39m     const { fixture, cmp, el } = await render({ getProducts: () => of(…
+    [90m 35|[39m     cmp[33m.[39mcategoryFilter [33m=[39m [34m2[39m[33m;[39m fixture[33m.[39m[34mdetectChanges[39m()[33m;[39m
+    [90m 36|[39m     [34mexpect[39m(el[33m.[39m[34mquerySelectorAll[39m([32m'tbody tr'[39m)[33m.[39mlength)[33m.[39m[34mtoBe[39m([34m1[39m)[33m;[39m
+    [90m   |[39m                                                    [31m^[39m
+    [90m 37|[39m     [34mexpect[39m(el[33m.[39mtextContent)[33m.[39m[34mtoContain[39m([32m'Novel'[39m)[33m;[39m
+    [90m 38|[39m   })[33m;[39m
+[90m [2m❯[22m fulfilled chunk-M65JKFVJ.js:[2m93:24[22m[39m
+[90m [2m❯[22m _ZoneDelegate.invoke node_modules/zone.js/fesm2015/zone.js:[2m356:158[22m[39m
+[90m [2m❯[22m _ZoneImpl.run node_modules/zone.js/fesm2015/zone.js:[2m125:35[22m[39m
+[90m [2m❯[22m node_modules/zone.js/fesm2015/zone.js:[2m2083:30[22m[39m
+[90m [2m❯[22m _ZoneDelegate.invokeTask node_modules/zone.js/fesm2015/zone.js:[2m382:171[22m[39m
+[90m [2m❯[22m _ZoneImpl.runTask node_modules/zone.js/fesm2015/zone.js:[2m163:37[22m[39m
+[90m [2m❯[22m drainMicroTaskQueueSynchronously node_modules/zone.js/fesm2015/zone.js:[2m549:23[22m[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/4]⎯[22m[39m
+
+
+[2m Test Files [22m [1m[31m4 failed[39m[22m[2m | [22m[1m[32m16 passed[39m[22m[90m (20)[39m
+[2m      Tests [22m [1m[31m4 failed[39m[22m[2m | [22m[1m[32m110 passed[39m[22m[90m (114)[39m
+[2m   Start at [22m 18:18:40
+[2m   Duration [22m 2.41s[2m (environment 65%, setup 16%, tests 10%, import 6%, transform 3%)[22m
+
