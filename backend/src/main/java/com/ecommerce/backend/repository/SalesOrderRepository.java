@@ -1,9 +1,7 @@
 package com.ecommerce.backend.repository;
 
 import com.ecommerce.backend.entity.SalesOrder;
-import jakarta.persistence.LockModeType;
 import org.springframework.data.jpa.repository.JpaRepository;
-import org.springframework.data.jpa.repository.Lock;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;
 
@@ -28,8 +26,7 @@ public interface SalesOrderRepository extends JpaRepository<SalesOrder, Long> {
     @Query("select o from SalesOrder o join fetch o.customer")
     List<SalesOrder> findAllWithCustomer();
 
-    /** Row lock used by status updates / cancellation so the same order cannot be changed twice concurrently. */
-    @Lock(LockModeType.PESSIMISTIC_WRITE)
-    @Query("select o from SalesOrder o where o.orderId=:id")
+    /** Row lock used by status updates / cancellation. */
+    @Query(value = "SELECT * FROM SalesOrder WHERE orderId = :id FOR UPDATE", nativeQuery = true)
     Optional<SalesOrder> findByIdForUpdate(@Param("id") Long id);
 }

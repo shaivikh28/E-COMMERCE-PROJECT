@@ -1,9 +1,7 @@
 package com.ecommerce.backend.repository;
 
 import com.ecommerce.backend.entity.Product;
-import jakarta.persistence.LockModeType;
 import org.springframework.data.jpa.repository.JpaRepository;
-import org.springframework.data.jpa.repository.Lock;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;
 
@@ -12,8 +10,7 @@ import java.util.Optional;
 
 public interface ProductRepository extends JpaRepository<Product, Integer> {
 
-    @Lock(LockModeType.PESSIMISTIC_WRITE)
-    @Query("select p from Product p where p.productId = :id")
+    @Query(value = "SELECT * FROM Product WHERE productId = :id FOR UPDATE", nativeQuery = true)
     Optional<Product> findByIdForUpdate(@Param("id") Integer id);
 
     /** Case-insensitive search over name, SKU, description and category name. */
