@@ -47,8 +47,24 @@ export class CategoryDetailComponent implements OnInit {
     this.categories.getCategory(id).subscribe({
       next: c => {
         this.category = c; this.loading = false; this.cdr.detectChanges();
-        this.productApi.getProducts().subscribe({ next: p => this.products = p.filter(x => x.category?.categoryId === id), error: () => {} });
-      },
+this.productApi.getProducts().subscribe({
+  next: p => {
+    console.log('Category ID:', id);
+    console.log('Products received:', p);
+
+    this.products = p.filter(
+      x => Number(x.category?.categoryId) === id
+    );
+
+    console.log('Matching products:', this.products);
+    this.cdr.detectChanges();
+  },
+  error: e => {
+    console.error('Products API error:', e);
+    this.error = 'Could not load products for this category.';
+    this.cdr.detectChanges();
+  }
+});      },
       error: e => { this.error = e?.error?.error || 'Could not load the category.'; this.loading = false; this.cdr.detectChanges(); }
     });
   }
